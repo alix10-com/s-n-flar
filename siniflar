@@ -1,0 +1,22 @@
+class ogrenci():
+    def __init__(self,adi="",soyadi=""):#kurucu fonksiyon
+        self.adi=adi
+        self.soyadi=soyadi
+        print(f"{self.adi} {self.soyadi} isimli öğrenci oluşturuldu")
+        self.devam=[]
+
+    def devamsizlik(self,tarih=""): #metod ekledik
+        self.tarih=tarih
+        if self.tarih not in self.devam:
+            self.devam.append(self.tarih)
+            print(f"{self.adi} isimli öğrencinin {len(self.devam)} gün devamsızlığı var")
+
+o269=ogrenci("Zeynep","Öz")
+o233=ogrenci("Yağmur","İnce")
+o239=ogrenci("Zeren","Özalp")
+o33=ogrenci("Hakan","Vay")
+
+o269.devamsizlik("02.12.2026")
+o269.devamsizlik("03.12.2026")
+o239.devamsizlik("01.12.2026")
+o33.devamsizlik("02.12.2026")
